@@ -19,7 +19,7 @@
 - Git
 
 ## 教科書 (これと公式ドキュメントで進める)
-- [mixiの社内トレーニング資料](https://github.com/mixi-inc/iOSTraining)
+- [mixiの社内トレーニング資料](https://github.com/mixi-inc/iOSTraining) <- メインはこれ！
 - [はてなのインターン生用テキスト](https://github.com/hatena/Hatena-Textbook/blob/master/ios-app-development-with-web-api.md)
 
 ## 発表形式
@@ -29,7 +29,14 @@
 - タイムアタックなんかもおもしろいかもね(TableViewとか頻繁に使うやつは)
 
 ## 番外編：サービスアイデアについて
-- Lean
-- Idea Thinking
-- MVP
+- [サービス開発の全体観に関する記事](http://growthhack.vasily.jp/2015/01/startup-roadmap/)
+
+- [Hooked Model](http://www.slideshare.net/nireyal/hooked-workshop-17974533)
+
+- 【重要】[Lean Canvasの書き方](http://www.slideshare.net/studytech/ss-23454300)
+
+-  【おそらく最重要】[Javelin Board](http://www.javelin.com/experiment-board.html)
+
+サービスアイデアの発案と妥当性の検証について，ツールとしてはLean CanvasとJavelin Boardを紹介している．Lean Canvasはビジネスとして成立させることにフォーカスしている．Javelin Boardはそのアイデアがユーザーに求められているのかを検証することにフォーカスしている．
+
 
