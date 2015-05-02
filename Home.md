@@ -33,10 +33,11 @@
 
 - [Hooked Model](http://www.slideshare.net/nireyal/hooked-workshop-17974533)
 
-- 【重要】[Lean Canvasの書き方](http://www.slideshare.net/studytech/ss-23454300)
+-  [Lean Canvasの書き方](http://www.slideshare.net/studytech/ss-23454300)【重要】
 
--  【おそらく最重要】[Javelin Board](http://www.javelin.com/experiment-board.html)
+-  [Javelin Board](http://www.javelin.com/experiment-board.html)【おそらく最重要】
 
-サービスアイデアの発案と妥当性の検証について，ツールとしてはLean CanvasとJavelin Boardを紹介している．Lean Canvasはビジネスとして成立させることにフォーカスしている．Javelin Boardはそのアイデアがユーザーに求められているのかを検証することにフォーカスしている．
+サービスアイデアの発案と妥当性の検証について，ツールとしてはLean CanvasとJavelin Boardを紹介している．  
+Lean Canvasはビジネスとして成立させることにフォーカスしており，Javelin Boardはそのアイデアがユーザーに求められているのかを検証することにフォーカスしている．
 
 
