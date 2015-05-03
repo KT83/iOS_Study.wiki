@@ -19,7 +19,10 @@
 - Git
 
 ## 教科書 (これと公式ドキュメントで進める)
-- [mixiの社内トレーニング資料](https://github.com/mixi-inc/iOSTraining) <- メインはこれ！
+- [mixiの社内トレーニング資料](https://github.com/mixi-inc/iOSTraining) <- メインはこれ！  
+	わかりにくそうなとこ追加解説
+		- [BlockとGCDについて](BlockとGCD)
+
 - [はてなのインターン生用テキスト](https://github.com/hatena/Hatena-Textbook/blob/master/ios-app-development-with-web-api.md)
 
 ## 発表形式
