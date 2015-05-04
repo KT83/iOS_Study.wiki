@@ -1,6 +1,6 @@
-# 2.1 UINavigationController の追加解説
+## 2.1 UINavigationController の追加解説
 
-## 最初の演習が，テキスト通り素直に実装するとおそらくできない...
+#### 最初の演習が，テキスト通り素直に実装するとおそらくできない...
 
 単純にテキストがすごくわかりにくいだけですね．とりあえず解決方法から順に説明します．
 
@@ -8,7 +8,7 @@
 
 ### 解決方法
 
-#### StoryBoardにはじめからあるViewControllerとは別に，"MixiViewController"をつくる！
+##### StoryBoardにはじめからあるViewControllerとは別に，"MixiViewController"をつくる！
 
 たぶん，テキスト通りに進めると，はじめから置いてあるやつを"MixiViewController"ってしたくなると思うんですけど，そうじゃないっす！
 
@@ -29,20 +29,22 @@
 - NavigationControllerをつくってMixiViewControllerクラスのオブジェクトである"viewController"を表示
 - "viewController"のボタンが押されたら，また新しく画面を作って遷移する
 
-#### 1 起動したらViewControllerを立ち上げて，NavigationControllerを生成する
+##### 1 起動したらViewControllerを立ち上げて，NavigationControllerを生成する
 
 
-```objective-c:ViewContorller.m
+```objective-c
+// ViewContorller.m
+
 - (void)viewDidAppear:(BOOL)animated
  {
      [super viewDidAppear:animated];
-     // ①:MixiViewControllerのオブジェクトを生成
+     // 1:MixiViewControllerのオブジェクトを生成
      UIViewController *viewController = [self.storyboard instantiateViewControllerWithIdentifier:@"MixiViewController"];
 
-     // ②:①で作ったviewControllerをルートに持つUINavigationControllerのオブジェクトを生成
+     // 2:1で作ったviewControllerをルートに持つUINavigationControllerのオブジェクトを生成
      UINavigationController *navigationController = [[UINavigationController alloc] initWithRootViewController:viewController];
 
-     // ③:②でつくったnavigationControllerを表示
+     // 3:2でつくったnavigationControllerを表示
      [self presentViewController:navigationController animated:YES completion:nil];
      
  }
@@ -52,10 +54,11 @@
 つまり，こいつが呼ばれるのは最初の1回だけ！  
 ViewDidLoadにNSLog書いてなんか吐かせればわかるかと
 
-#### 2 MixiViewControllerの方では，ボタンが押されたら新しくオブジェクトつくって遷移させる
+##### 2 MixiViewControllerの方では，ボタンが押されたら新しくオブジェクトつくって遷移させる
 
 
-```objective-c:MixiVewController.m
+```objective-c
+// MixiVewController.m
 
 - (IBAction)pushButtonTapped:(id)sender
 {
@@ -68,5 +71,5 @@ ViewDidLoadにNSLog書いてなんか吐かせればわかるかと
 
 ```
 
-### 要は？
+#### 要は？
 要は，ViewControllerが呼ばれないとNavigationControllerが生成されない！＝ 遷移できない！
