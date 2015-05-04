@@ -21,15 +21,12 @@
 ## 教科書 (これと公式ドキュメントで進める)
 - [mixiの社内トレーニング資料](https://github.com/mixi-inc/iOSTraining) <- メインはこれ！  
 
-わかりにくそうなとこ追加解説
+- [はてなのインターン生用テキスト](https://github.com/hatena/Hatena-Textbook/blob/master/ios-app-development-with-web-api.md)
 
-
+## わかりにくそうなとこ追加解説
 
 [BlockとGCDについて](BlockとGCD)
-
-
-
-- [はてなのインターン生用テキスト](https://github.com/hatena/Hatena-Textbook/blob/master/ios-app-development-with-web-api.md)
+[NavigationControllerのところ](2.1追加解説.md)
 
 ## 発表形式
 - 1人1テーマで教科書を読み込み，解説資料とサンプルコード(丸写し禁止)を作る．
