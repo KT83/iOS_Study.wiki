@@ -27,7 +27,7 @@
 
 - [BlockとGCDについて](BlockとGCD)
 
-- [NavigationControllerのところ](2.1追加解説.md)
+- [NavigationControllerのところ](NaigationController追加解説.md)
 
 ## 発表形式
 - 1人1テーマで教科書を読み込み，解説資料とサンプルコード(丸写し禁止)を作る．
