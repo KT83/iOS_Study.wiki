@@ -29,6 +29,8 @@
 
 - [NavigationControllerのところ](NavigationController追加解説)
 
+- [NSIntegerのフォーマット指定子のお話](http://d.hatena.ne.jp/unk_pizza/20140515/p1)
+
 ## 発表形式
 - 1人1テーマで教科書を読み込み，解説資料とサンプルコード(丸写し禁止)を作る．
 - 解説資料はSlideShareもしくはwikiで，サンプルコードはgithubで共有．

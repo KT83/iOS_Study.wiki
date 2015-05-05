@@ -19,7 +19,7 @@
 - もう1つは，クラスもStoryboardIDも MixiViewController (任意)
 - 起動時の画面は ViewController の方(→が乗っかってる)
 
-![Storyboar](wiki/images/storyboard.png)
+![Storyboard](wiki/images/storyboard.png)
 
 **これで解決！**
 
